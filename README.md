@@ -1,4 +1,4 @@
-Java-version: 26? Spring Boot 4.2.0 Databasnamn: items
+Java-version: 25 Spring Boot 4.2.0 Databasnamn: items Testdatabasnamn: items_test
 
 # CAR
 
@@ -12,7 +12,7 @@ Java-version: 26? Spring Boot 4.2.0 Databasnamn: items
 - make : String (obligatorisk)
 - model : String
 - price : double
-- getters, setters
+- getters
 
 ## Validation
 
@@ -51,9 +51,24 @@ Java-version: 26? Spring Boot 4.2.0 Databasnamn: items
 - title : String (obligatorisk)
 - directors : List<Director>
 - actors : List<Actor>
-- genre : List<Genre>
+- genres : List<String>
 - hours : Double
+- getters
+- toString ()
+
+### Klass namn: Director (inbäddade dokument)
+
+- name : String
+- age : Integer
 - getters, setters
+- toString ()
+
+### Klass namn: Actor (inbäddade dokument)
+
+- name : String
+- age : Integer
+- getters, setters
+- toString ()
 
 ## Validation
 
@@ -83,7 +98,7 @@ bsonType: 'string'
 - id: String
 - title : String (obligatorisk)
 - author : String
-- getters, setters
+- getters
 
 ## Validation
 
