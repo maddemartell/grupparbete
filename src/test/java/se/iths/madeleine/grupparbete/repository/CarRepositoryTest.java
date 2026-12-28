@@ -1,13 +1,11 @@
-package se.iths.madeleine.grupparbete;
+package se.iths.madeleine.grupparbete.repository;
 
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.mongodb.test.autoconfigure.DataMongoTest;
 import org.springframework.dao.DataIntegrityViolationException;
 import se.iths.madeleine.grupparbete.model.Car;
-import se.iths.madeleine.grupparbete.repository.CarRepository;
 
 import java.util.Optional;
 
